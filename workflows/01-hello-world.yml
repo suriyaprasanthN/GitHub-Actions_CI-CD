@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hello World
-        run: echo "Hello World1"
+        run: echo "Hello World2"
       
       - name: Hello World with a variable
         run: |
