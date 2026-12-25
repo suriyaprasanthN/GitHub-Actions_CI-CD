@@ -9,7 +9,7 @@ jobs:
 
       - name: Hello World with a variable
         run: |
-          MESSAGE="Hello World1"
+          MESSAGE="Hello World"
           echo $MESSAGE
           echo "The message is: $RUNNER_OS"
           echo "The message is: $GITHUB_REPOSITORY"
